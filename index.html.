@@ -1,305 +1,48 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Chettinad Tea Town 2</title>
-
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Chettinad CT² Tea Town, Kadiyapatti">
+<title>Chettinad CT² Tea Town | Kadiyapatti</title>
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    background: #fff8ed;
-    color: #3e2415;
-}
-
-header {
-    background: #351b0d;
-    color: #e8bd67;
-    padding: 20px;
-    text-align: center;
-}
-
-header h1 {
-    font-size: 32px;
-}
-
-header p {
-    margin-top: 8px;
-    color: white;
-}
-
-nav {
-    background: #754323;
-    padding: 15px;
-    text-align: center;
-    position: sticky;
-    top: 0;
-    z-index: 10;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 12px;
-    font-weight: bold;
-}
-
-nav a:hover {
-    color: #ffd477;
-}
-
-.hero {
-    min-height: 400px;
-    background:
-    linear-gradient(#0008, #0008),
-    url("https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1400")
-    center/cover;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    color: white;
-    padding: 30px;
-}
-
-.hero h2 {
-    font-size: 45px;
-    color: #ffd477;
-}
-
-.hero p {
-    margin: 15px;
-    font-size: 19px;
-}
-
-.btn {
-    display: inline-block;
-    background: #d6a348;
-    color: #351b0d;
-    padding: 13px 25px;
-    border-radius: 25px;
-    text-decoration: none;
-    font-weight: bold;
-    margin-top: 15px;
-}
-
-section {
-    padding: 50px 7%;
-    text-align: center;
-}
-
-section h2 {
-    font-size: 32px;
-    color: #754323;
-    margin-bottom: 25px;
-}
-
-.products {
-    display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-    gap: 25px;
-}
-
-.card {
-    background: white;
-    border-radius: 15px;
-    overflow: hidden;
-    box-shadow: 0 4px 15px #0002;
-    padding-bottom: 20px;
-    transition: 0.3s;
-}
-
-.card:hover {
-    transform: translateY(-7px);
-}
-
-.card img {
-    width: 100%;
-    height: 180px;
-    object-fit: cover;
-}
-
-.card h3 {
-    margin: 15px;
-    color: #653719;
-}
-
-.card p {
-    color: #95621e;
-    font-weight: bold;
-}
-
-.about {
-    background: #f1dfc5;
-    line-height: 1.8;
-}
-
-.contact {
-    background: #351b0d;
-    color: white;
-}
-
-.contact h2 {
-    color: #e8bd67;
-}
-
-footer {
-    background: #211006;
-    color: white;
-    text-align: center;
-    padding: 20px;
-}
-
-@media(max-width:600px) {
-    header h1 {font-size:25px;}
-    .hero h2 {font-size:32px;}
-    nav a {
-        display: inline-block;
-        margin: 7px;
-        font-size: 13px;
-    }
-}
-</style>
-</head>
-
-<body>
-
-<header>
-    <h1>☕ CHETTINAD TEA TOWN 2</h1>
-    <p>Fresh Bakery • Tasty Sweets • Special Tea</p>
-</header>
-
-<nav>
-    <a href="#home">Home</a>
-    <a href="#bakery">Bakery</a>
-    <a href="#sweets">Sweets</a>
-    <a href="#tea">Tea & Coffee</a>
-    <a href="#contact">Contact</a>
-</nav>
-
-<div class="hero" id="home">
-    <div>
-        <h2>Welcome to Chettinad Tea Town 2</h2>
-        <p>Every Bite Brings Happiness!</p>
-        <a href="#bakery" class="btn">Explore Our Menu</a>
-    </div>
-</div>
-
-<section id="bakery">
-    <h2>🍰 Our Bakery Items</h2>
-    <div class="products">
-
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=500">
-            <h3>Fresh Bread</h3>
-            <p>₹40</p>
-        </div>
-
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=500">
-            <h3>Croissant</h3>
-            <p>₹50</p>
-        </div>
-
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500">
-            <h3>Chocolate Cake</h3>
-            <p>₹100</p>
-        </div>
-
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1550617931-e17a7b70dce2?w=500">
-            <h3>Muffins</h3>
-            <p>₹35</p>
-        </div>
-
-    </div>
-</section>
-
-<section id="sweets">
-    <h2>🍬 Traditional Sweets</h2>
-    <div class="products">
-
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1605197161470-5d4b5e9c1c8e?w=500">
-            <h3>Laddu</h3>
-            <p>₹20</p>
-        </div>
-
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1589119908995-c6837fa14848?w=500">
-            <h3>Jangiri</h3>
-            <p>₹30</p>
-        </div>
-
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1601303516534-6ce7f8c2a0e5?w=500">
-            <h3>Gulab Jamun</h3>
-            <p>₹25</p>
-        </div>
-
-    </div>
-</section>
-
-<section id="tea">
-    <h2>☕ Tea & Coffee Specials</h2>
-    <div class="products">
-
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?w=500">
-            <h3>Special Tea</h3>
-            <p>₹15</p>
-        </div>
-
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500">
-            <h3>Filter Coffee</h3>
-            <p>₹25</p>
-        </div>
-
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=500">
-            <h3>Ginger Tea</h3>
-            <p>₹20</p>
-        </div>
-
-    </div>
-</section>
-
-<section class="about">
-    <h2>About Our Bakery</h2>
-    <p>
-        Welcome to Chettinad Tea Town 2!
-        We serve delicious bakery products,
-        traditional sweets and freshly prepared
-        tea and coffee. Visit us with your family
-        and enjoy the taste of happiness.
-    </p>
-</section>
-
-<section class="contact" id="contact">
-    <h2>Contact Us</h2>
-    <p>📍 Location: Kadiyapatti, Tamil Nadu</p>
-    <p>📞 Phone: 9626440492</p>
-    <p>🕒 Freshness and taste every day!</p>
-
-    <a class="btn"
-       href="https://wa.me/919626440492?text=Hello%20Chettinad%20Tea%20Town%202">
-       Order on WhatsApp
-    </a>
-</section>
-
-<footer>
-    <p>© 2026 Chettinad Tea Town 2</p>
-    <p>Thank You! Visit Again ❤️</p>
-</footer>
-
-</body>
-</html>
+:root{--brown:#281510;--cream:#fff7e9;--gold:#e9bd70;--muted:#79665a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}img{max-width:100%}body{margin:0;background:var(--cream);color:#2b1a14;font-family:Georgia,serif;overflow-x:hidden}
+.top{background:#160b08;color:#f7e6c7;text-align:center;padding:9px;font:11px Arial;letter-spacing:2px}
+header{position:sticky;top:0;z-index:5;background:#281510f5;color:white;padding:12px 5%;display:flex;align-items:center;justify-content:space-between;gap:15px;box-shadow:0 5px 20px #0003}
+.brand{display:flex;align-items:center;gap:10px;font-weight:bold;letter-spacing:1px}.brand img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}.brand small{display:block;color:var(--gold);font:10px Arial;letter-spacing:3px;margin-top:4px}
+nav{display:flex;gap:20px;flex-wrap:wrap}nav a{color:#fff0dc;text-decoration:none;font:bold 12px Arial}nav a:hover{color:var(--gold)}
+.hero{min-height:78vh;display:grid;place-items:center;text-align:center;color:white;padding:60px 20px;background:linear-gradient(90deg,#170b09dc,#170b0980),var(--i-shop-front-wide) center/cover}
+.hero>div{max-width:800px}.tag{color:var(--gold);font:bold 12px Arial;letter-spacing:4px;text-transform:uppercase}
+h1{font-size:clamp(38px,8vw,86px);line-height:1;margin:18px 0;text-shadow:0 5px 20px #0008}h1 span{color:var(--gold)}.hero p{font:16px/1.8 Arial;color:#fff1df;max-width:620px;margin:0 auto 25px}
+.btn{display:inline-block;background:var(--gold);color:#281510;text-decoration:none;padding:14px 24px;font:bold 12px Arial;letter-spacing:1px}
+section{padding:72px clamp(18px,6vw,85px)}.head{text-align:center;max-width:700px;margin:0 auto 35px}.head h2,.about h2{font-size:clamp(28px,4vw,46px);color:var(--brown);margin:10px 0}.head p,.about p{font:14px/1.9 Arial;color:var(--muted)}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center;background:#fffdf8}.about img{width:100%;height:390px;object-fit:cover;border-radius:5px;box-shadow:0 15px 35px #32190f22}.quote{font-style:italic;color:#a65b2b!important;font-size:18px!important}
+/* New tea & coffee section: photo shown in full, uncropped */
+.tea{background:#fffdf8;display:grid;grid-template-columns:1.15fr 1fr;gap:38px;align-items:center}
+.tea img{width:100%;height:auto;display:block;border-radius:5px;box-shadow:0 15px 35px #32190f22}
+.tea h2{font-size:clamp(28px,4vw,46px);color:var(--brown);margin:10px 0}.tea p{font:14px/1.9 Arial;color:var(--muted)}
+.specials{background:#f1e3cf}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card{background:#fffaf2;box-shadow:0 10px 24px #32190f18;overflow:hidden;border-radius:5px;transition:.2s}.card:hover{transform:translateY(-5px)}.card img{width:100%;height:245px;object-fit:cover;display:block}.card div{padding:18px}.card h3{margin:0 0 8px;color:var(--brown);font-size:22px}.card p{font:13px/1.7 Arial;color:var(--muted);margin:0}
+.gallery{background:#281510;color:white}.gallery .head h2{color:white}.gallery .head p{color:#e5d2c1}.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.photos img{width:100%;height:260px;object-fit:cover;border:3px solid #ffffff22;border-radius:4px;cursor:pointer;transition:.25s}.photos img:hover{transform:scale(1.025)}
+.visit{text-align:center;color:white;background:linear-gradient(#21100ee8,#21100ee8),var(--i-shop-front-close) center/cover}.visit h2{font-size:clamp(28px,5vw,48px)}.visit p{font:15px/1.8 Arial;color:#f2dfcd}.address{color:var(--gold)!important;font-weight:bold;font-size:18px!important}
+footer{background:#160b08;color:#cdb9a8;text-align:center;padding:25px;font:12px/1.9 Arial}footer strong{color:var(--gold);letter-spacing:2px}
+#viewer{display:none;position:fixed;inset:0;background:#000e;z-index:20;align-items:center;justify-content:center;padding:20px}#viewer.show{display:flex}#viewer img{max-width:95vw;max-height:90vh;border:3px solid white}.close{position:absolute;right:22px;top:12px;color:white;font-size:38px;background:none;border:0}
+@media(max-width:900px){.cards{grid-template-columns:1fr 1fr}.photos{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){header{flex-direction:column;position:static}nav{justify-content:center;gap:14px}section{padding:52px 18px}.about,.tea{grid-template-columns:1fr;gap:24px}.about img{height:280px}.photos img{height:200px}.hero{min-height:65vh}}
+@media(max-width:480px){.cards,.photos{grid-template-columns:1fr}.photos img{height:245px}.top{font-size:9px;letter-spacing:1px}}
+</style></head><body>
+<div class="top">FRESH TREATS • TRADITIONAL SWEETS • TEA-TIME HAPPINESS</div>
+<header><div class="brand"><img data-i="brand-logo" alt="CT² logo"><div>CHETTINAD CT²<small>TEA TOWN</small></div></div>
+<nav><a href="#home">HOME</a><a href="#about">ABOUT</a><a href="#tea">TEA &amp; COFFEE</a><a href="#specials">SPECIALS</a><a href="#gallery">GALLERY</a><a href="#visit">VISIT US</a></nav></header>
+<main>
+<section class="hero" id="home"><div><div class="tag">Welcome to Chettinad CT² Tea Town</div><h1>Where Taste Gets<br><span>A Signature</span></h1><p>Discover the joy of tea-time favourites, colourful traditional sweets and delicious cakes. A lovely stop for little treats and happy moments.</p><a class="btn" href="#specials">EXPLORE OUR SPECIALS</a></div></section>
+<section class="about" id="about"><img data-i="shop-front-close" alt="Chettinad CT² Tea Town shop front"><div><div class="tag">A warm welcome</div><h2>A little place for big smiles</h2><p>Step into Chettinad CT² Tea Town and enjoy a welcoming shop filled with tempting bakery favourites, traditional sweets and cakes. Whether you are picking up a quick snack or treats to share, we hope every visit brings you happiness.</p><p class="quote">“Every bite tells a delicious story.”</p></div></section>
+<section class="tea" id="tea"><img data-i="tea-coffee" alt="Fresh coffee, tea leaves and coffee beans on a wooden table"><div><div class="tag">Sip &amp; Relax</div><h2>Tea &amp; Coffee Time</h2><p>Enjoy a warm cup of freshly brewed tea or coffee with your favourite snacks and sweets. Perfect for a quiet break or a chat with friends and family.</p></div></section>
+<section class="specials" id="specials"><div class="head"><div class="tag">Fresh from our display</div><h2>Explore Our Treats</h2><p>A colourful selection inspired by the treats shown in your shop photos.</p></div><div class="cards">
+<article class="card"><img data-i="traditional-sweets" alt="Traditional Indian sweets"><div><h3>Traditional Sweets</h3><p>Classic Indian sweet varieties for celebrations and everyday enjoyment.</p></div></article>
+<article class="card"><img data-i="cakes-display" alt="Cakes and pastries"><div><h3>Cakes &amp; Pastries</h3><p>Lovely cake slices and celebration cakes for your special moments.</p></div></article>
+<article class="card"><img data-i="sweets-display" alt="Bakery and sweets display"><div><h3>Bakery Favourites</h3><p>Explore the tempting treats and snacks in our display counter.</p></div></article></div></section>
+<section class="gallery" id="gallery"><div class="head"><div class="tag">Captured at our shop</div><h2>Photo Gallery</h2><p>Tap a photo to enlarge it.</p></div><div class="photos">
+<img data-i="shop-front-wide" alt="Shop exterior wide" onclick="openPhoto(this)"><img data-i="shop-front-close" alt="Shop exterior close" onclick="openPhoto(this)"><img data-i="brand-logo" alt="Chettinad CT² logo" onclick="openPhoto(this)"><img data-i="sweets-display" alt="Sweets display" onclick="openPhoto(this)"><img data-i="traditional-sweets" alt="Traditional sweets" onclick="openPhoto(this)"><img data-i="cakes-display" alt="Cake display" onclick="openPhoto(this)"><img data-i="tea-coffee" alt="Tea and coffee" onclick="openPhoto(this)"></div></section>
+<section class="visit" id="visit"><div class="tag">We are happy to welcome you</div><h2>Visit Chettinad CT² Tea Town</h2><p class="address">Kadiyapatti, Tamil Nadu, India</p><p>Come by and enjoy your favourite tea-time treats.</p><a class="btn" href="#home">BACK TO TOP</a></section>
+</main><footer><strong>CHETTINAD CT² TEA TOWN</strong><br>Where Taste Gets a Signature<br>Kadiyapatti, Tamil Nadu, India<br>© <span id="year"></span> Chettinad CT² Tea Town</footer>
+<div id="viewer" onclick="this.classList.remove('show')"><button class="close" aria-label="Close">&times;</button><img id="big" alt="Enlarged shop photo"></div>
+<script>const IMG={"brand-logo": "data:image/jpeg;base64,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
